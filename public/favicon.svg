@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="skygrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="sungrad" x1="18" y1="12" x2="36" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#skygrad)" />
+  <circle cx="27" cy="24" r="9" fill="url(#sungrad)" />
+  <path
+    d="M44.5 44H21.5C17.3579 44 14 40.6421 14 36.5C14 32.6908 16.84 29.5453 20.521 29.0649C21.8414 24.4167 26.1223 21 31.2 21C37.2751 21 42.2 25.9249 42.2 32C42.2 32.275 42.1899 32.5477 42.1701 32.8176C45.9749 33.428 48.9 36.7263 48.9 40.7C48.9 42.5225 46.9301 44 44.5 44Z"
+    fill="white"
+    fill-opacity="0.95"
+  />
+</svg>
