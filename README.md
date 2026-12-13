@@ -91,3 +91,4 @@ vercel
 ## Attribution
 
 Weather and geocoding data provided by [Open-Meteo.com](https://open-meteo.com/).
+# Day1
